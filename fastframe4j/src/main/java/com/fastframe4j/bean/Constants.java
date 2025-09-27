@@ -1,4 +1,4 @@
-package com.fastframe4j.constant;
+package com.fastframe4j.bean;
 
 public class Constants {
 

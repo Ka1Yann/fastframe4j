@@ -1,6 +1,6 @@
 package com.fastframe4j.builder;
 
-import com.fastframe4j.constant.Constants;
+import com.fastframe4j.bean.Constants;
 import com.fastframe4j.utils.PropertiesUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -39,7 +39,7 @@ public class TableBuilder {
                 logger.info("table_name = {}, table_comment = {}", tableName, comment);
             }
         } catch (SQLException e) {
-            logger.error("SQL执行失败", e);
+            logger.error("读取表信息SQL执行失败", e);
         } finally {
             if (conn != null) {
                 try {conn.close();} catch (SQLException e) {logger.error(e.getMessage(), e);}
