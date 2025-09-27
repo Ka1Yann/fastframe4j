@@ -19,9 +19,9 @@ public class TableInfo {
     private String beanName;
 
     /**
-     * bean的参数名称
+     * 辅助查询bean的名称
      */
-    private String beanParamName;
+    private String queryBeanName;
 
     /**
      * 表的注释
@@ -49,7 +49,7 @@ public class TableInfo {
     private Boolean haveDateTime;
 
     /**
-     * 是否有BigDecimal类型
+     * 是否有BigDecimal类型的字段
      */
     private Boolean haveBigDecimal;
 
@@ -90,12 +90,12 @@ public class TableInfo {
         this.beanName = beanName;
     }
 
-    public String getBeanParamName() {
-        return beanParamName;
+    public String getQueryBeanName() {
+        return queryBeanName;
     }
 
-    public void setBeanParamName(String beanParamName) {
-        this.beanParamName = beanParamName;
+    public void setQueryBeanName(String queryBeanName) {
+        this.queryBeanName = queryBeanName;
     }
 
     public String getComment() {

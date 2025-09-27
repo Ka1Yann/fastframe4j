@@ -12,10 +12,10 @@ public class FieldInfo {
     /**
      * 实体类bean的属性名称
      */
-    private String propertyName;
+    private String beanFieldName;
 
     /**
-     * 执行的sql类型
+     * 字段在mysql中的类型
      */
     private String sqlType;
 
@@ -42,12 +42,12 @@ public class FieldInfo {
         FieldName = fieldName;
     }
 
-    public String getPropertyName() {
-        return propertyName;
+    public String getBeanFieldName() {
+        return beanFieldName;
     }
 
-    public void setPropertyName(String propertyName) {
-        this.propertyName = propertyName;
+    public void setBeanFieldName(String beanFieldName) {
+        this.beanFieldName = beanFieldName;
     }
 
     public String getComment() {

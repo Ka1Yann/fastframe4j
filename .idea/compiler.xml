@@ -7,12 +7,16 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="fastframe4j" />
-        <module name="fastframe4j-demo" />
+        <module name="fastframe4j (1)" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="fastframe4j-demo" target="1.8" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="fastframe4j (1)" options="-parameters" />
       <module name="fastframe4j-demo" options="-parameters" />
     </option>
   </component>
